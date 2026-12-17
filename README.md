@@ -18,13 +18,13 @@
 
 <img align="right" width="265" src="./assets/vettel-about.jpg" alt="Sebastian Vettel - 2013 Indian GP" />
 
-**Mayank Tharwani (`Aokiro`)** — a Systems & AI Engineer and Computer Science student from India, currently CTO at **Kritix AI** and Founder of **Kairo**.
+**Mayank Tharwani (`Aokiro`)** is a Systems & AI Engineer and Computer Science student from India, currently CTO at **Kritix AI** and Founder of **Kairo**.
 
 I enjoy building local-first AI tools, autonomous agents, and full-stack software that run fast, stay private, and work cleanly under the hood without bloat.
 
 My stack spans **Python, TypeScript, JavaScript, Rust, React, Next.js, Node.js, FastAPI, Django, and PostgreSQL**, bringing together local LLM inference (Ollama), browser automation, voice pipelines, and security tooling.
 
-My goal is simple: write clean code, engineer reliable systems that last, and keep pushing what runs locally on your own machine — explore more at [mayanktharwani.netlify.app](https://mayanktharwani.netlify.app).
+My goal is simple: write clean code, engineer reliable systems that last, and keep pushing what runs locally on your own machine. Explore more at [mayanktharwani.netlify.app](https://mayanktharwani.netlify.app).
 
 <br clear="right" />
 
