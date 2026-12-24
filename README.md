@@ -65,7 +65,7 @@ My goal is simple: write clean code, engineer reliable systems that last, and ke
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aokiro112/Calvik">Calvik</a></strong>
+      <strong><a href="https://github.com/Aokiro112/Calvik">Calvik</a></strong> · <a href="https://calvik.mayanktharwani9.workers.dev/">Live</a>
       <br />
       Open-source, self-hostable AI communications &amp; mini-CPaaS platform featuring multi-tenant RLS isolation, transactional outbox messaging, LiveKit SIP voice AI, and an append-only billing ledger.
       <br /><br />
