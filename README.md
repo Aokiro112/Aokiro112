@@ -24,7 +24,7 @@ I enjoy building local-first AI tools, autonomous agents, and full-stack softwar
 
 My stack spans **Python, TypeScript, JavaScript, Rust, React, Next.js, Node.js, FastAPI, Django, and PostgreSQL**, bringing together local LLM inference (Ollama), browser automation, voice pipelines, and security tooling.
 
-My goal is simple: write clean code, engineer reliable systems that last, and keep pushing what runs locally on your own machine. Explore more at [mayanktharwani.netlify.app](https://mayanktharwani.netlify.app).
+My goal is simple: write clean code, engineer reliable systems that last, and keep pushing what runs locally on your own machine. Explore more at [mayank-tharwani.vercel.app](https://mayank-tharwani.vercel.app/).
 
 <br clear="right" />
 
