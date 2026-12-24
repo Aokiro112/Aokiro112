@@ -47,7 +47,7 @@ My goal is simple: write clean code, engineer reliable systems that last, and ke
     <img src="https://skillicons.dev/icons?i=gmail" width="44" height="44" alt="Email" />
   </a>
   &nbsp;
-  <a href="mayank-tharwani.vercel.app/" target="_blank">
+  <a href="https://mayank-tharwani.vercel.app" target="_blank">
     <img src="./assets/icon-portfolio.svg" width="44" height="44" alt="Portfolio" />
   </a>
 </p>
