@@ -65,11 +65,11 @@ My goal is simple: write clean code, engineer reliable systems that last, and ke
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aokiro112/Local-URL-to-AI-tutor">Local URL-to-AI Tutor</a></strong>
+      <strong><a href="https://github.com/Aokiro112/Calvik">Calvik</a></strong>
       <br />
-      Privacy-first local AI video tutor converting YouTube URLs into Roman Hinglish study notes, timestamp-grounded Q&amp;A chat, transcripts, and revision quizzes on 4 GB VRAM.
+      Open-source, self-hostable AI communications &amp; mini-CPaaS platform featuring multi-tenant RLS isolation, transactional outbox messaging, LiveKit SIP voice AI, and an append-only billing ledger.
       <br /><br />
-      <code>Python</code> · <code>FastAPI</code> · <code>Ollama</code> · <code>faster-whisper</code> · <code>yt-dlp</code> · <code>SQLite</code>
+      <code>Rust</code> · <code>Axum</code> · <code>PostgreSQL</code> · <code>NATS</code> · <code>LiveKit</code> · <code>Next.js</code>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Aokiro112/AI-Browser">Aokiro Browser</a></strong>
@@ -88,11 +88,11 @@ My goal is simple: write clean code, engineer reliable systems that last, and ke
       <code>Python</code> · <code>Ollama</code> · <code>Electron</code> · <code>React</code> · <code>faster-whisper</code> · <code>MCP</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aokiro112/Kairoo">Kairo</a></strong>
+      <strong><a href="https://github.com/Aokiro112/idle-visualizer">idle-visualizer</a></strong>
       <br />
-      Autonomous cybersecurity AI copilot combining a ReAct pentesting loop, Nmap/Nuclei/Subfinder recon, Playwright DOM auditing, E2B sandboxes, and AST static analysis.
+      Native Linux desktop lyric visualizer monitoring MPRIS media players to render word-by-word synchronized rolling typography on a pure black canvas with Wayland layer-shell support.
       <br /><br />
-      <code>Next.js</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>Playwright</code> · <code>Docker</code> · <code>E2B</code>
+      <code>Rust</code> · <code>GTK4</code> · <code>OpenGL</code> · <code>Pango/Cairo</code> · <code>Wayland</code> · <code>MPRIS</code>
     </td>
   </tr>
 </table>
